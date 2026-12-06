@@ -1,16 +1,26 @@
-## Hi there 👋
+Olá! 👋💗 Seja bem-vindo(a) ao meu perfil!
 
-<!--
-**emillycaregnato3006-svg/emillycaregnato3006-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍💻 Sobre mim
 
-Here are some ideas to get you started:
+* 💖 Nome: Emilly Beatriz Rossi
+* 🎓 Curso: Informática
+* 🏫 Instituição: IFC – Campus Fraiburgo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+✨ Meus hobbies
+
+* 🎧 Ouvir música
+* 🏋️ Treinar
+* 🏃‍♀️ Correr
+
+❤️ O que mais gosto no curso
+
+Gosto de aprender coisas novas sobre tecnologia, informática e programação.
+
+🚀 Meu objetivo profissional
+
+Meu objetivo é crescer profissionalmente na área da tecnologia, adquirir novos conhecimentos e desenvolver minhas habilidades.
+
+💻 Linguagens de programação
+
+✨ Obrigada pela visita ao meu perfil! 💗
 -->
