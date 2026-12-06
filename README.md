@@ -23,4 +23,19 @@ Meu objetivo é crescer profissionalmente na área da tecnologia, adquirir novos
 💻 Linguagens de programação
 
 ✨ Obrigada pela visita ao meu perfil! 💗
+💻 Linguagens de programação
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 -->
